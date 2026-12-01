@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ceylon Brew - Authentic Sri Lankan Coffee & Tea</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Ceylon<span>Brew</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Heritage</a></li>
+                <li><a href="#products">Our Blends</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#order" class="nav-cta">Order Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="badge">100% Pure & Organic</span>
+            <h1>Experience the Authentic Taste of Ceylon</h1>
+            <p>Handpicked single-origin tea leaves and freshly roasted Arabica coffee beans delivered straight from the misty hills of Sri Lanka to your cup.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="cta-btn">Explore Blends</a>
+                <a href="#order" class="secondary-btn">Claim 15% Off</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Heritage / About Section with Local Photo -->
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="images/plantation.jpg" alt="Sri Lankan Tea Plantation">
+            </div>
+            <div class="about-text">
+                <span class="sub-tag">OUR STORY</span>
+                <h2>From the Misty Hills of Sri Lanka</h2>
+                <p>Founded with a passion for Sri Lanka's rich agricultural heritage, Ceylon Brew connects local hill-country farmers directly with beverage lovers worldwide.</p>
+                <p>Every leaf is hand-plucked at peak freshness and every bean is roasted in small batches to bring you an unforgettable aroma in every cup.</p>
+                <a href="#products" class="text-link">Discover Our Collection &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Blends (Products) Section -->
+    <section id="products" class="products">
+        <h2>Our Signature Blends</h2>
+        <p class="section-subtitle">Crafted with passion for true tea and coffee connoisseurs</p>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="images/product1.jpg" alt="Nuwara Eliya Silver Tips">
+                <div class="product-info">
+                    <h3>Nuwara Eliya Silver Tips</h3>
+                    <p>Delicate, aromatic white tea harvested at dawn from high-altitude estates.</p>
+                    <div class="price-row">
+                        <span class="price">Rs. 1,850</span>
+                        <a href="#order" class="small-btn">Order</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="images/product2.jpg" alt="Kandy Highland Roast">
+                <div class="product-info">
+                    <h3>Kandy Highland Roast</h3>
+                    <p>Rich, medium-dark roasted Arabica beans with hints of dark chocolate and spice.</p>
+                    <div class="price-row">
+                        <span class="price">Rs. 2,200</span>
+                        <a href="#order" class="small-btn">Order</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="images/product3.jpg" alt="Ceylon Cinnamon Spice Tea">
+                <div class="product-info">
+                    <h3>Ceylon Cinnamon Tea</h3>
+                    <p>Pure black tea infused with authentic Sri Lankan Alba cinnamon bark.</p>
+                    <div class="price-row">
+                        <span class="price">Rs. 1,450</span>
+                        <a href="#order" class="small-btn">Order</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <h2>Crafted With Care</h2>
+        <p class="section-subtitle">A glimpse into our estates, roasting process, and brewing culture</p>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="images/gallery1.jpg" alt="Fresh Coffee Pour">
+            </div>
+            <div class="gallery-item">
+                <img src="images/gallery2.jpg" alt="Tea Leaves">
+            </div>
+            <div class="gallery-item">
+                <img src="images/gallery3.jpg" alt="Roasted Coffee Beans">
+            </div>
+            <div class="gallery-item">
+                <img src="images/gallery4.jpg" alt="Ceylon Tea Cup">
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <h2>What Our Customers Say</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <p>"The Kandy Highland Roast is hands down the best local coffee I've ever tasted. The aroma fills the entire kitchen!"</p>
+                <h4>- Kasun Perera, Colombo</h4>
+            </div>
+            <div class="testimonial-card">
+                <p>"Ceylon Cinnamon Tea has become part of my daily morning routine. Fresh, authentic, and fast delivery."</p>
+                <h4>- Dilini Jayawardena, Kandy</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Generation / Order CTA Section -->
+    <section id="order" class="cta-section">
+        <div class="cta-box">
+            <h2>Get 15% Off Your First Order!</h2>
+            <p>Fill out the quick form below to claim your discount code or place an instant order.</p>
+            <form class="order-form">
+                <input type="text" placeholder="Your Full Name" required>
+                <input type="email" placeholder="Your Email Address" required>
+                <select required>
+                    <option value="" disabled selected>Select Your Favorite Blend</option>
+                    <option value="silver-tips">Nuwara Eliya Silver Tips</option>
+                    <option value="highland-roast">Kandy Highland Roast</option>
+                    <option value="cinnamon-tea">Ceylon Cinnamon Tea</option>
+                </select>
+                <button type="submit" class="cta-btn">Claim My 15% Discount</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="logo">Ceylon<span>Brew</span></div>
+            <p>123 Hill Street, Kandy, Sri Lanka | hello@ceylonbrew.lk | +94 81 234 5678</p>
+            <div class="social-links">
+                <a href="#">Facebook</a> | 
+                <a href="#">Instagram</a> | 
+                <a href="#">LinkedIn</a>
+            </div>
+            <p class="copyright">&copy; 2026 Ceylon Brew. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
